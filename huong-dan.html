@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng · Tatabot</title>
+<meta name="description" content="Cài đặt Tatabot, kết nối giả lập qua ADB, nhập khóa API, chạy từng chế độ, tra đội hình và đào kho báu.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./">Giới thiệu</a>
+    <a href="chuc-nang.html">Chức năng</a>
+    <a href="huong-dan.html" aria-current="page">Hướng dẫn sử dụng</a>
+    <a href="root.html">Hướng dẫn root</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main class="narrow">
+  <div class="page-head">
+    <h1>Hướng dẫn sử dụng</h1>
+    <p class="lead">Từ lúc cài đặt tới lúc bấm Bắt đầu. Làm một lần cho mỗi hồ sơ, sau đó chỉ cần chọn chế độ và chạy.</p>
+  </div>
+
+  <h2 id="chuan-bi">1. Chuẩn bị giả lập</h2>
+  <ol class="steps">
+    <li><p><strong>Giả lập Android có ADB.</strong> Tatabot được thử với MuMu Player (Android 12). Đặt độ phân giải dọc <code>1080×1920</code>, 480 DPI.</p></li>
+    <li><p><strong>Cài và đăng nhập game</strong> Clash of Critters bản Việt Nam (<code>com.farlightgames.pgame.gp.vn</code>) trong giả lập.</p></li>
+    <li><p><strong>Root giả lập</strong> nếu bạn muốn dùng Quick Deploy, Săn Bắn Zobo và bàn đào Kho Báu. Làm theo <a href="root.html">hướng dẫn root</a>. Không root vẫn dùng được các chế độ còn lại.</p></li>
+  </ol>
+
+  <h2 id="cai-dat">2. Cài Tatabot</h2>
+  <ol class="steps">
+    <li><p>Bấm <a data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải Tatabot</a> và chạy file <code>Tatabot-…-x64-setup.exe</code>. Muốn kiểm tra file, so mã SHA-256 với <a href="SHA256SUMS.txt">SHA256SUMS.txt</a>.</p></li>
+    <li><p>Mở Tatabot. Lần đầu, Tatabot khởi động ADB đi kèm nên Windows có thể hỏi về <code>adb.exe</code> trong hộp thoại tường lửa. Đó là ADB của Tatabot, chỉ nói chuyện với giả lập trên máy bạn.</p></li>
+    <li><p>Cửa sổ chính có ba tab: <b>Điều khiển</b>, <b>Đội hình</b>, <b>Cài đặt</b>. Mở Tatabot <b>không</b> tự chạy gì.</p></li>
+  </ol>
+  <figure><img src="img/che-do-auto-battle.png" width="1036" height="769" alt="Cửa sổ Tatabot ở tab Điều khiển" loading="lazy"><figcaption>Tab Điều khiển. Cột trái là danh sách hồ sơ (tối đa 4), phía trên là trạng thái và nút Bắt đầu.</figcaption></figure>
+
+  <h2 id="adb">3. Nhập thiết bị ADB</h2>
+  <ol class="steps">
+    <li><p>Vào <b>Cài đặt → ADB của hồ sơ</b>.</p></li>
+    <li><p>Nhập địa chỉ ADB của giả lập, ví dụ <code>127.0.0.1:5555</code> hoặc <code>emulator-5554</code> (cổng từ 1024 đến 65535, chỉ địa chỉ trên máy bạn).</p></li>
+    <li><p>Bấm <b>Lưu thiết bị ADB</b>. Mọi chế độ của hồ sơ này đều dùng thiết bị đó.</p></li>
+  </ol>
+  <div class="note"><p>Nhiều giả lập thì mỗi hồ sơ nhập một địa chỉ khác nhau. Đừng cho hai hồ sơ cùng trỏ vào một giả lập.</p></div>
+
+  <h2 id="api">4. Nhập khóa API đội hình</h2>
+  <p>Cần cho Tự Động Chiến Đấu và tra đội hình.</p>
+  <ol class="steps">
+    <li><p>Lấy khóa từ trang cá nhân của bạn tại <b>coc.lta90.site</b>.</p></li>
+    <li><p>Trong <b>Cài đặt → Khóa API đội hình</b>, dán khóa vào ô <i>Nhập khóa</i> rồi bấm <b>Lưu khóa</b>. Khi xong, góc phải của khung ghi <b>Đã thiết lập</b>. Muốn đổi thì nhập khóa mới, muốn bỏ thì bấm <b>Xóa khóa</b>.</p></li>
+  </ol>
+  <figure><img src="img/cai-dat.png" width="1036" height="769" alt="Tab Cài đặt: ô thiết bị ADB, khóa API và thông số theo chế độ" loading="lazy"><figcaption>Cài đặt: thiết bị ADB (trái), khóa API (phải), phía dưới là thông số theo chế độ.</figcaption></figure>
+  <div class="warn"><p><b>Giữ file riêng tư.</b> Khóa được lưu dạng văn bản trong <code>ClashOfCritters.toml</code> của hồ sơ, trong <code>%APPDATA%\com.anhlt3010.Tatabot</code>. Đừng gửi file này cho người khác.</p></div>
+
+  <h2 id="chay">5. Chọn chế độ và chạy</h2>
+  <ol class="steps">
+    <li><p>Ở tab <b>Điều khiển</b>, chọn chế độ. Dưới danh sách là mô tả ngắn và các thông số đã lưu của chế độ đó.</p></li>
+    <li><p>Đưa game về đúng màn bắt đầu của chế độ (ví dụ sảnh chính hoặc màn chọn màn), bấm <b>Bắt đầu</b>.</p></li>
+    <li><p>Theo dõi <b>Nhật ký</b> bên phải; lọc theo mức độ bằng ô chọn phía trên. Muốn dừng thì bấm <b>Dừng</b>.</p></li>
+  </ol>
+  <div class="note"><p>Đóng cửa sổ Tatabot sẽ dừng mọi tác vụ đang chạy. Đổi thông số thì <b>Lưu thông số</b> hoặc <b>Hoàn tác</b> trước khi bấm Bắt đầu.</p></div>
+  <p class="muted">Mỗi chế độ có gì và cần gì, xem ở trang <a href="chuc-nang.html">Chức năng</a>.</p>
+
+  <h2 id="doi-hinh">6. Tra đội hình</h2>
+  <ol class="steps">
+    <li><p>Mở tab <b>Đội hình</b>. Chọn <b>Chiến đấu</b> hoặc một hệ Võ Đường.</p></li>
+    <li><p>Nhập màn, ví dụ <code>15-50</code> (Võ Đường: <code>4-2</code>, màn từ 1 đến 10), rồi nhấn Enter hoặc <b>Tra cứu</b>. Bấm −/+ để đổi màn.</p></li>
+    <li><p>Dùng hai mũi tên để xem các đội hình khác của màn đó. <b>Làm mới</b> hỏi lại máy chủ.</p></li>
+    <li><p>Muốn lấy màn đang hiện trong giả lập thì bấm <b>Đọc từ màn hình</b>; muốn xếp đội hình đang xem vào game thì bấm <b>Triển khai nhanh</b>.</p></li>
+  </ol>
+  <figure><img src="img/doi-hinh.png" width="1036" height="769" alt="Tab Đội hình, màn 15-50 với bàn 5×5 và danh sách 15 Tatari" loading="lazy"><figcaption>Đội hình màn 15-50: bàn bên trái, danh sách vị trí và bậc bên phải.</figcaption></figure>
+
+  <h2 id="kho-bau">7. Đào kho báu với bàn trong Tatabot <span class="tag root">cần root</span></h2>
+  <ol class="steps">
+    <li><p>Bảo đảm giả lập đã root (xem <a href="root.html">hướng dẫn root</a>), chọn <b>Truy Tìm Kho Báu</b> rồi bấm <b>Bắt đầu</b>. Tatabot kiểm tra root trước; máy không root thì bạn tự đào trong game.</p></li>
+    <li><p>Tatabot đưa game tới màn Kho Báu. Khi hiện <b>“Chọn đồng đội để đào cùng”</b>, hãy chọn đồng đội trong game (Tatabot chờ tối đa 300 giây).</p></li>
+    <li><p>Khi màn đào hiện ra, khung Tatabot ghi <b>“Hãy mở map đào trong game, rồi bấm Bắt đầu đào”</b>. Bấm <b>Bắt đầu đào</b> trong Tatabot.</p></li>
+    <li><p>Tatabot đọc bàn từ RAM (lần đầu có thể lâu hơn), vẽ lại bàn và tô nổi các ô nên đào trước kèm phần trăm. Khi ghi <b>“Sẵn sàng: bấm một ô để đào”</b>, hãy bấm vào ô bạn chọn, Tatabot đào đúng ô đó trong game.</p></li>
+    <li><p>Hết cuốc thì Tatabot đóng cửa sổ mua và dừng. Tatabot không bao giờ tự mua cuốc.</p></li>
+  </ol>
+  <div class="split">
+    <figure><img src="img/kho-bau-ban-dao.png" width="1022" height="880" alt="Bàn đào kho báu trong Tatabot" loading="lazy"><figcaption>Trong Tatabot: kho báu đã lộ màu vàng, ô gợi ý viền sáng kèm phần trăm.</figcaption></figure>
+    <figure class="phone-img"><img src="img/kho-bau-game.png" width="720" height="1280" alt="Màn đào kho báu trong game" loading="lazy"><figcaption>Trong game: đúng bàn mà Tatabot vừa đọc (đã che tên và ảnh người chơi).</figcaption></figure>
+  </div>
+
+  <h2 id="nhieu-ho-so">8. Chạy nhiều giả lập</h2>
+  <p>Bấm <b>Thêm hồ sơ</b> ở cột trái (tối đa 4). Mỗi hồ sơ nhập thiết bị ADB, khóa API và thông số riêng, và chạy tác vụ độc lập với các hồ sơ khác. Xóa một hồ sơ đang không chạy ở <b>Cài đặt → Xóa hồ sơ</b>; luôn giữ lại ít nhất một hồ sơ.</p>
+
+  <h2 id="cap-nhat">9. Cập nhật</h2>
+  <p>Khi có bản mới, Tatabot hiện hộp thoại kèm nội dung thay đổi. Bản cập nhật được ký số và chỉ tải từ trang này.</p>
+
+  <h2 id="loi">10. Xử lý sự cố</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Hiện tượng</th><th>Cách xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Không kết nối được giả lập</td><td>Kiểm tra giả lập đang chạy và địa chỉ ADB ở <b>Cài đặt → ADB của hồ sơ</b> đúng với giả lập. Mỗi giả lập một địa chỉ riêng.</td></tr>
+      <tr><td>Tra đội hình không ra kết quả</td><td>Kiểm tra khóa API đã ở trạng thái <b>Đã thiết lập</b>. Ô màn phải có giá trị thật (ví dụ <code>15-50</code>), không phải chữ gợi ý mờ.</td></tr>
+      <tr><td>Nhật ký báo <code>Treasure Hunt icon not found on Pinball screen</code></td><td>Tatabot không thấy biểu tượng Kho Báu trên màn Pinball. Kiểm tra sự kiện Kho Báu đang mở và game không bị hộp thoại nào che, đưa game về sảnh rồi bấm Bắt đầu lại.</td></tr>
+      <tr><td>Kho Báu: “Máy không root”</td><td>Giả lập chưa root, hoặc (với KernelSU) quyền root chưa được cấp cho Shell. Xem <a href="root.html#kiem-tra">phần kiểm tra root</a>.</td></tr>
+      <tr><td>Quick Deploy không chạy, đội hình vẫn xếp bằng kéo thả</td><td>Bình thường khi giả lập không root hoặc game vừa cập nhật lên bản mới chưa được kiểm chứng. Tatabot tự quay về kéo thả.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Vẫn lỗi? Gửi ảnh nhật ký tại <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a>, nhớ che thông tin cá nhân.</p>
+</main>
+
+<footer>
+  <div>Tatabot · <a href="https://github.com/tatabot-app/tatabot-public">tatabot-public trên GitHub</a> · <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi / góp ý</a></div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

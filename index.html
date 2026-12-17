@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatabot · Bot tự động Clash of Critters trên Windows</title>
+<meta name="description" content="Tatabot tự động hóa Clash of Critters trên giả lập Android qua ADB: tự đánh, Võ Đường, Tổng Tấn Công, Phiêu Lưu Cổ Vật, câu cá, Truy Tìm Kho Báu, Săn Bắn Zobo.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./" aria-current="page">Giới thiệu</a>
+    <a href="chuc-nang.html">Chức năng</a>
+    <a href="huong-dan.html">Hướng dẫn sử dụng</a>
+    <a href="root.html">Hướng dẫn root</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Clash of Critters · Windows · ADB</div>
+      <h1>Để Tatabot chơi hộ những việc lặp đi lặp lại.</h1>
+      <p class="lead">Tatabot điều khiển game trên giả lập Android: tự đánh màn, xếp đội hình, đi Võ Đường, tham gia Tổng Tấn Công, câu cá, săn Zobo và hỗ trợ đào kho báu. Mọi thứ chạy ngay trên máy bạn, không cần Python hay cài thêm gì khác.</p>
+      <div class="cta">
+        <a class="btn primary" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải Tatabot <span class="meta" style="color:inherit;opacity:.75" data-version></span></a>
+        <a class="btn ghost" href="huong-dan.html">Xem hướng dẫn</a>
+      </div>
+      <p class="meta">Windows 10/11 64-bit · tự cập nhật khi có bản mới · <a href="SHA256SUMS.txt">mã SHA-256</a> để kiểm tra file tải</p>
+    </div>
+    <figure style="margin:0">
+      <img src="img/che-do-auto-battle.png" width="1036" height="769" alt="Cửa sổ Tatabot ở màn Điều khiển, đang chọn chế độ Tự Động Chiến Đấu">
+      <figcaption>Màn Điều khiển: chọn chế độ, bấm Bắt đầu, theo dõi nhật ký.</figcaption>
+    </figure>
+  </section>
+
+  <h2>Tatabot làm được gì</h2>
+  <div class="grid">
+    <a class="card" href="chuc-nang.html#auto-battle"><h3>Tự Động Chiến Đấu</h3><p>Đọc màn đang chơi, tra đội hình phù hợp và triển khai. Có Quick Deploy trên giả lập root, nếu không thì kéo thả.</p></a>
+    <a class="card" href="chuc-nang.html#vo-duong"><h3>Võ Đường Huy Hiệu</h3><p>Chạy Võ Đường bằng các đội hình đã lưu sẵn trên máy, không bỏ phiếu, không tải gì thêm khi đang chạy.</p></a>
+    <a class="card" href="chuc-nang.html#rally"><h3>Tổng Tấn Công</h3><p>Tự tham gia các đợt Tổng Tấn Công, có chờ giữa các lần tham gia lại.</p></a>
+    <a class="card" href="chuc-nang.html#co-vat"><h3>Phiêu Lưu Cổ Vật</h3><p>Chạy liên tục hoặc giới hạn số lượt, theo tỉ lệ thắng tối thiểu bạn đặt.</p></a>
+    <a class="card" href="chuc-nang.html#cau-ca"><h3>Cuộc Thi Câu Cá</h3><p>Tự tham gia Cuộc Thi Câu Cá, thời gian bấm có thể chỉnh.</p></a>
+    <a class="card" href="chuc-nang.html#kho-bau"><h3>Truy Tìm Kho Báu <span class="tag root">cần root</span></h3><p>Dựng lại bàn đào ngay trong Tatabot, tô nổi ô nên đào trước kèm phần trăm.</p></a>
+    <a class="card" href="chuc-nang.html#zobo"><h3>Săn Bắn Zobo <span class="tag root">cần root</span></h3><p>Tự vào phòng, chỉ bắn khi có boss lớn nhất; đủ số phát bắn hoặc không có boss thì sang phòng mới.</p></a>
+    <a class="card" href="chuc-nang.html#doi-hinh"><h3>Tra đội hình</h3><p>Xem đội hình gợi ý cho từng màn Chiến đấu và Võ Đường, ngay trong cửa sổ Tatabot.</p></a>
+    <a class="card" href="chuc-nang.html#ho-so"><h3>Tối đa 4 hồ sơ</h3><p>Chạy nhiều giả lập song song, mỗi hồ sơ có thiết bị ADB và cài đặt riêng.</p></a>
+  </div>
+
+  <h2>Những gì cần có</h2>
+  <ul>
+    <li>Windows 10/11 64-bit.</li>
+    <li>Giả lập Android có bật ADB. Tatabot được thử với <b>MuMu Player (Android 12)</b>, màn hình dọc <code>1080×1920</code>, 480 DPI.</li>
+    <li>Game Clash of Critters bản Việt Nam (<code>com.farlightgames.pgame.gp.vn</code>) cài trong giả lập.</li>
+    <li>Khóa API đội hình lấy từ trang cá nhân tại <b>coc.lta90.site</b> (cho Tự Động Chiến Đấu và tra đội hình).</li>
+    <li>Giả lập <b>đã root</b>, nếu bạn muốn dùng Quick Deploy, Săn Bắn Zobo và bàn đào Kho Báu. Xem <a href="root.html">hướng dẫn root</a>.</li>
+  </ul>
+
+  <h2>Cái nào cần root</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Chức năng</th><th>Không root</th><th>Có root</th></tr></thead>
+    <tbody>
+      <tr><td>Tự Động Chiến Đấu, Võ Đường</td><td>Chạy bình thường, xếp đội hình bằng kéo thả</td><td>Thêm Quick Deploy: xếp cả đội hình trong vài giây</td></tr>
+      <tr><td>Tổng Tấn Công, Phiêu Lưu Cổ Vật, Câu Cá</td><td>Chạy bình thường</td><td>Không khác</td></tr>
+      <tr><td>Truy Tìm Kho Báu</td><td>Tatabot không làm gì trong game, bạn tự đào</td><td>Có bàn đào, gợi ý ô nên đào, đào theo ô bạn bấm</td></tr>
+      <tr><td>Săn Bắn Zobo</td><td>Không dùng được</td><td>Dùng được</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Thiết kế để bạn yên tâm</h2>
+  <div class="grid">
+    <div class="card"><h3>Không tự chạy</h3><p>Mở Tatabot không bắt đầu tác vụ nào. Chỉ khi bạn bấm <b>Bắt đầu</b>, bot mới thao tác trên giả lập.</p></div>
+    <div class="card"><h3>Đóng cửa sổ là dừng</h3><p>Đóng Tatabot sẽ dừng toàn bộ tác vụ đang chạy. Nút <b>Dừng</b> hủy tác vụ của từng hồ sơ.</p></div>
+    <div class="card"><h3>Đọc RAM chỉ để đọc</h3><p>Bàn kho báu và phòng Zobo chỉ được đọc. Chỉ riêng Quick Deploy ghi vào RAM một lần cho mỗi lần xếp đội hình rồi khôi phục lại.</p></div>
+    <div class="card"><h3>Không tự mua cuốc</h3><p>Khi đào kho báu, hết cuốc thì Tatabot đóng cửa sổ mua và dừng, không bao giờ tiêu tiền hộ bạn.</p></div>
+  </div>
+
+  <div class="note"><p>Tatabot là công cụ độc lập của cộng đồng, không liên kết với nhà phát hành Clash of Critters. Dùng bot có thể vi phạm điều khoản của game; bạn tự chịu trách nhiệm khi sử dụng.</p></div>
+</main>
+
+<footer>
+  <div>Tatabot · <a href="https://github.com/tatabot-app/tatabot-public">tatabot-public trên GitHub</a> · <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi / góp ý</a></div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

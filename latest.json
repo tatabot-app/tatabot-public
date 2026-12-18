@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://tatabot-app.github.io/tatabot-public/Tatabot-1.3.10-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0hvVWNIcXlDVUdzZ09jN0V4YU4vR0NwcHllMksxdDQyZWY5MlpZU2xGYTg4SjhYUmN6cWs3ZEJwQ1NDN1pVUXZDbDV1L2tDT2dlbmRqR3o0NGt6SVJDdkRKQWN2OWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI5MjUwCWZpbGU6VGF0YWJvdC0xLjMuMTAteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4xMApJOWJEeGJuM05JU1JpaDNwNnRGdkZXcWprWDRxMkFadFpNb2VWWHNaMGtBdS9xVjV2aStKYzNwUjV2MDdUVFlWYzVTOWEyYjNSa0hLZFhRM2lrZkFBZz09Cg=="
+    }
+  },
+  "version": "1.3.10",
+  "pub_date": "2026-12-18T21:28:01Z",
+  "notes": "### Cải tiến\n\n- Nhật ký được viết lại cho dễ đọc: mỗi dòng ở mức INFO là một câu tiếng Việt ngắn kể bot đang làm gì (màn, lần thử, số lượng), không còn tọa độ hay tên template.\n- Nhật ký hiện rõ các công đoạn xử lý của bot (ví dụ Tự động chiến đấu > Màn > Chuẩn bị đội hình > Triển khai), có thời gian của từng công đoạn.\n- Mức DEBUG ghi đầy đủ dữ liệu để dò lỗi: màn hình nhận ra, độ tin cậy, tọa độ chạm, lý do chọn nhánh, thời gian chờ, lệnh ADB và kết quả Quick Deploy.\n- Dòng bắt đầu và kết thúc nhiệm vụ nêu rõ hồ sơ, thiết bị và tổng thời gian; thử lại sau sự cố ghi rõ lần thứ mấy và nguyên nhân."
+}

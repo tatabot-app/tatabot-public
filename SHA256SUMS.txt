@@ -1,0 +1,1 @@
+be63d5a2afbf90f68bcb5d8a63d398ccfa34207419f7f35a8b5d7f10118beed1  Tatabot-1.8.6-x64-setup.exe

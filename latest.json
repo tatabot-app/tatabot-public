@@ -1,0 +1,11 @@
+{
+  "notes": "### Tính năng mới\n\n- Săn Zobo: công tắc \"Bắn đến chết\" (mặc định tắt). Khi bật, bot bỏ qua số phát tối đa và bắn đến khi boss chết hoặc rời đi. Bot vẫn rời phòng nếu Khóa Mục Tiêu bỏ boss, số xu không giảm hoặc hết buff.\n- Săn Zobo: nhật ký ghi số xu đã tiêu, số boss đã hạ, số lần trúng thưởng và điểm kiếm được sau mỗi phòng, cho cả lượt chạy và cộng dồn mọi lượt chạy.\n- Săn Zobo: màn chế độ và Thống kê có thêm số boss đã hạ, xu đã tiêu và điểm kiếm được.\n\n### Thay đổi\n\n- Săn Zobo: tổng xu của lượt chạy tính theo số dư trong game. Xu bắn nhầm mục tiêu và xu bắn ngoài phòng (gồm cả lúc farm buff) được ghi riêng.\n- Săn Zobo: đọc số xu nhanh hơn khi đang bắn boss, nên số phát sát giới hạn đã đặt hơn. Vẫn có thể lệch vài phát.\n\n### Sửa lỗi\n\n- Săn Zobo: bot giữ bắn quá lâu ngay sau khi bật Khóa Mục Tiêu nên vượt số phát tối đa.\n- Dòng bắt đầu trong nhật ký hiện đúng phiên bản ứng dụng.\n- Trang đăng nhập trên web dùng đúng giao diện và phông chữ mới.",
+  "version": "2.2.0",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0hvVWNIcXlDVURYVExNajhiR3lkWEw0YWkvbnY1WGtwbW92ZnV5VzROK1R2ZlNWL2lrL1plVUIzYzNObVBpM0JZRm5CaFAvNFc4U3IrUWFOWkJHYUhDYlBRdkk0amdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2OTM3CWZpbGU6VGF0YWJvdC0yLjIuMC14NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKVitpRkMxVC9JczZKOVJtZUdEMzNUdTlVb2ZsazFoOUpHMU5zRStPOFlIQSs4a3RmbU1obHBDWUpPQTZvVlkvTUlOSDFPSHJkL1VPd051YTVQS2lXRGc9PQo=",
+      "url": "https://tatabot-app.github.io/tatabot-public/Tatabot-2.2.0-x64-setup.exe"
+    }
+  },
+  "pub_date": "2026-12-24T01:49:09Z"
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatabot, bot tự động cho Clash of Critters trên Windows</title>
+<meta name="description" content="Tatabot chơi hộ Clash of Critters trên giả lập Android: tự đánh màn, Võ Đường, Tổng Tấn Công, Phiêu Lưu Cổ Vật, câu cá, Đua Bè, Truy Tìm Kho Báu, Săn Bắn Zobo.">
+<meta name="theme-color" content="#3e3a63">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./" aria-current="page">Giới thiệu</a>
+    <a href="chuc-nang.html">Chức năng</a>
+    <a href="huong-dan.html">Hướng dẫn</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main>
+  <section class="hero">
+    <h1>Để Tatabot cày Clash of Critters hộ bạn</h1>
+    <p class="lead">Tatabot chạy trên Windows và chơi game trong giả lập Android của bạn. Chọn một trong tám chế độ, bấm Bắt đầu, rồi xem kết quả ngay trên màn hình.</p>
+    <div class="cta">
+      <a class="btn go" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải Tatabot <span data-version></span></a>
+      <a class="btn" href="huong-dan.html">Xem hướng dẫn</a>
+    </div>
+    <p class="muted">Windows 10/11 64-bit. Kiểm tra file tải bằng <a href="SHA256SUMS.txt">mã SHA-256</a>.</p>
+  </section>
+
+  <section class="picker" aria-label="Tám chế độ của Tatabot">
+    <div class="rail">
+      <button type="button" aria-pressed="true" aria-controls="m-auto-battle"><span class="pic full" style="background:#f5a61a"><img src="assets/modes/battle.png" alt=""></span>Tự Động Chiến Đấu</button>
+      <button type="button" aria-pressed="false" aria-controls="m-vo-duong"><span class="pic full" style="background:#e8563c"><img src="assets/modes/dojo.png" alt=""></span>Võ Đường Huy Hiệu</button>
+      <button type="button" aria-pressed="false" aria-controls="m-rally"><span class="pic full" style="background:#3a9ff0"><img src="assets/modes/rally.png" alt=""></span>Tổng Tấn Công</button>
+      <button type="button" aria-pressed="false" aria-controls="m-co-vat"><span class="pic" style="background:#8a5cf6"><img src="assets/modes/artifact.png" alt=""></span>Phiêu Lưu Cổ Vật</button>
+      <button type="button" aria-pressed="false" aria-controls="m-cau-ca"><span class="pic" style="background:#27b8a6"><img src="assets/modes/fish.png" alt=""></span>Cuộc Thi Câu Cá</button>
+      <button type="button" aria-pressed="false" aria-controls="m-dua-be"><span class="pic" style="background:#ef4f7b"><img src="assets/modes/raft.png" alt=""></span>Đua Bè</button>
+      <button type="button" aria-pressed="false" aria-controls="m-kho-bau"><span class="pic" style="background:#4f6bdb"><img src="assets/modes/dig.png" alt=""></span>Truy Tìm Kho Báu</button>
+      <button type="button" aria-pressed="false" aria-controls="m-zobo"><span class="pic" style="background:#58a83a"><img src="assets/modes/zobo.png" alt=""></span>Săn Bắn Zobo</button>
+    </div>
+    <div class="stage">
+      <div id="m-auto-battle">
+        <img src="img/che-do-auto-battle.webp" width="1540" height="1112" alt="Màn Tự Động Chiến Đấu trong Tatabot: 23 trận thắng, đội hình màn 15-50 và diễn biến trận">
+        <div class="say"><p>Đọc màn đang chơi, tra đội hình, xếp quân rồi đánh tiếp.</p><a href="chuc-nang.html#auto-battle">Xem chi tiết</a></div>
+      </div>
+      <div id="m-vo-duong" hidden>
+        <img src="img/che-do-vo-duong.webp" width="1540" height="1112" alt="Màn Võ Đường Huy Hiệu trong Tatabot: 18 trận thắng, 3 huy hiệu và đội hình hệ Lôi" loading="lazy">
+        <div class="say"><p>Đi hết các hệ Võ Đường bằng đội hình tra từ máy chủ.</p><a href="chuc-nang.html#vo-duong">Xem chi tiết</a></div>
+      </div>
+      <div id="m-rally" hidden>
+        <img src="img/che-do-rally.webp" width="1540" height="1112" alt="Màn Tổng Tấn Công trong Tatabot: 14 nhóm đã tham gia và diễn biến" loading="lazy">
+        <div class="say"><p>Tìm nhóm trên bản đồ và tự tham gia.</p><a href="chuc-nang.html#rally">Xem chi tiết</a></div>
+      </div>
+      <div id="m-co-vat" hidden>
+        <img src="img/che-do-co-vat.webp" width="1540" height="1112" alt="Màn Phiêu Lưu Cổ Vật trong Tatabot: kết quả hôm nay, hệ số nhân và tỉ lệ thắng tối thiểu" loading="lazy">
+        <div class="say"><p>Đánh khi tỉ lệ thắng đủ cao, không thì rút lui.</p><a href="chuc-nang.html#co-vat">Xem chi tiết</a></div>
+      </div>
+      <div id="m-cau-ca" hidden>
+        <img src="img/che-do-cau-ca.webp" width="1540" height="1112" alt="Màn Cuộc Thi Câu Cá trong Tatabot: 37 cá câu được trên 41 lần thả cần" loading="lazy">
+        <div class="say"><p>Thả cần, chờ cá cắn câu và giật đúng lúc.</p><a href="chuc-nang.html#cau-ca">Xem chi tiết</a></div>
+      </div>
+      <div id="m-dua-be" hidden>
+        <img src="img/che-do-dua-be.webp" width="1540" height="1112" alt="Màn Đua Bè trong Tatabot: kết quả hôm nay, hệ số nhân và số lần quay tối đa" loading="lazy">
+        <div class="say"><p>Quay bè liên tục và chọn quà theo thứ tự bạn xếp.</p><a href="chuc-nang.html#dua-be">Xem chi tiết</a></div>
+      </div>
+      <div id="m-kho-bau" hidden>
+        <img src="img/che-do-kho-bau.webp" width="1540" height="1112" alt="Màn Truy Tìm Kho Báu trong Tatabot: bàn đào 7×7 với hai ô gợi ý 68% và 41%" loading="lazy">
+        <div class="say"><p>Hiện bàn đào ngay trong Tatabot, chỉ ra ô nên đào trước.</p><a href="chuc-nang.html#kho-bau">Xem chi tiết</a></div>
+      </div>
+      <div id="m-zobo" hidden>
+        <img src="img/che-do-zobo.webp" width="1540" height="1112" alt="Màn Săn Bắn Zobo trong Tatabot: 34 phòng đã vào, 9 boss đã hạ, xu và điểm" loading="lazy">
+        <div class="say"><p>Tìm phòng có boss lớn nhất rồi mới bắn.</p><a href="chuc-nang.html#zobo">Xem chi tiết</a></div>
+      </div>
+    </div>
+  </section>
+  <p class="sample">Ảnh chụp giao diện Tatabot với số liệu mẫu.</p>
+
+  <section class="block with-shot">
+    <div>
+      <h2>Rời máy vẫn điều khiển được</h2>
+      <p class="lead">Bật Điều khiển từ xa rồi quét mã QR để mở Tatabot trên điện thoại. Bạn đổi chế độ, xem diễn biến và chạm thẳng vào màn hình giả lập qua Stream.</p>
+      <div class="pairs">
+        <div><h3>Thống kê</h3><p>Xem kết quả hôm nay, 7 ngày hoặc 30 ngày, theo chế độ hay từng lần chạy.</p></div>
+        <div><h3>Đội hình</h3><p>Tra đội hình cho từng màn Chiến đấu và Võ Đường, rồi xếp thẳng vào game.</p></div>
+        <div><h3>Nhiều hồ sơ</h3><p>Chạy tối đa 4 giả lập cùng lúc, mỗi hồ sơ có thiết bị và thông số riêng.</p></div>
+        <div><h3>Tự cập nhật</h3><p>Có bản mới thì Tatabot báo kèm nội dung thay đổi, bạn chọn lúc cài.</p></div>
+      </div>
+    </div>
+    <figure class="phone"><img src="img/dien-thoai.webp" width="780" height="1688" alt="Tatabot trên điện thoại đang chạy Tự Động Chiến Đấu" loading="lazy"></figure>
+  </section>
+
+  <section class="block">
+    <h2>Bạn cần có</h2>
+    <ul class="plain">
+      <li>Máy <b>Windows 10/11 64-bit</b>.</li>
+      <li>Giả lập Android có bật ADB. Tatabot được thử với <b>MuMu Player (Android 12)</b>, màn hình dọc <code>1080×1920</code>, 480 DPI.</li>
+      <li>Game Clash of Critters bản Việt Nam (<code>com.farlightgames.pgame.gp.vn</code>).</li>
+      <li><b>Khóa API đội hình</b>, lấy ở trang cá nhân tại <b>coc.lta90.site</b>. Khóa cũng quyết định gói của bạn.</li>
+    </ul>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Gói</th><th>Free</th><th>Plus và Pro</th></tr></thead>
+      <tbody>
+        <tr><th>Chế độ</th><td>Tự Động Chiến Đấu</td><td>Cả tám chế độ</td></tr>
+        <tr><th>Tra và xếp đội hình, Điều khiển từ xa, Stream</th><td>Không có</td><td>Có</td></tr>
+        <tr><th>Số hồ sơ</th><td>1</td><td>Tối đa 4</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="block">
+    <h2>Bạn luôn là người quyết định</h2>
+    <div class="pairs">
+      <div><h3>Không tự chạy</h3><p>Mở Tatabot không bắt đầu chế độ nào. Bot chỉ thao tác sau khi bạn bấm Bắt đầu.</p></div>
+      <div><h3>Đóng cửa sổ là dừng</h3><p>Đóng Tatabot thì mọi chế độ đang chạy dừng theo.</p></div>
+      <div><h3>Không mua cuốc</h3><p>Hết cuốc khi đào kho báu, Tatabot đóng cửa sổ mua và dừng lại.</p></div>
+      <div><h3>Khóa API ở máy bạn</h3><p>Khóa được lưu trong hồ sơ trên máy, giao diện không hiện lại khóa.</p></div>
+    </div>
+    <div class="note" style="margin-top:36px"><p>Tatabot là công cụ độc lập của cộng đồng, không liên kết với nhà phát hành Clash of Critters. Dùng bot có thể vi phạm điều khoản của game và bạn tự chịu trách nhiệm khi sử dụng.</p></div>
+  </section>
+</main>
+
+<footer><div>
+  <a href="https://github.com/tatabot-app/tatabot-public">Tatabot trên GitHub</a>
+  <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi, góp ý</a>
+  <span>Hình ảnh trong game thuộc về Farlight Games.</span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

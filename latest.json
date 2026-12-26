@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://tatabot-app.github.io/tatabot-public/Tatabot-2.5.0-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0hvVWNIcXlDVUNoK1hjNkRMTzl5UlpTdjJ6Ynk4eGd5R2FTa2pjNmZYb0lIMkdiaGdQQzZObjc4Z3hUandUUTFpNVZMVGtVOE9halgwZjNycHowUXgraHFneVpkZnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExNTk4CWZpbGU6VGF0YWJvdC0yLjUuMC14NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKazFndHlINmV2ejlubTg3SHQ2MHNUU1BZOE9kWHI3dUFyd2ZEV3NtNENhS3NLc0ZMR3NseDFDZHZqMCsrb3NtY3NnVGxCckVwekJrZ1V4Um5JSDU4QVE9PQo="
+    }
+  },
+  "version": "2.5.0",
+  "notes": "### Mới\n\n- Pinball - Đột kích: bấm vào mục này trong danh sách chế độ, Tatabot hiện ngay 10 người bạn offline lâu nhất, kèm vị trí trong danh sách, giờ thoát lần cuối và thời gian đã offline. Bot chỉ đọc RAM (khoảng 1 giây), không bấm gì trong game và dùng được cả khi đang chạy chế độ khác. Cần giả lập đã root. Danh sách Báo Thù không có vì game không cho biết giờ offline của họ.\n\n### Thay đổi\n\n- Mọi chế độ: khi game hiện bảng thông báo chỉ có một nút \"Xác Nhận\" (ví dụ \"Không thể tấn công ô mục tiêu.\"), bot bấm Xác Nhận rồi chạy tiếp. Bảng hỏi có thêm nút Hủy thì bot không tự trả lời.",
+  "pub_date": "2026-12-26T19:00:09Z"
+}

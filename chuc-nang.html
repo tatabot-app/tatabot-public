@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chức năng của Tatabot</title>
+<meta name="description" content="Tám chế độ của Tatabot cho Clash of Critters, cùng tra đội hình, thống kê và điều khiển từ xa.">
+<meta name="theme-color" content="#3e3a63">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./">Giới thiệu</a>
+    <a href="chuc-nang.html" aria-current="page">Chức năng</a>
+    <a href="huong-dan.html">Hướng dẫn</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main>
+  <div class="page-head">
+    <h1>Chức năng</h1>
+    <p class="lead">Tám chế độ chơi hộ, cùng công cụ tra đội hình, thống kê và điều khiển từ xa. Ảnh chụp dùng số liệu mẫu.</p>
+  </div>
+
+  <section class="feature" id="auto-battle">
+    <div>
+      <h2><span class="pic full big" style="background:#f5a61a"><img src="assets/modes/battle.png" alt=""></span>Tự Động Chiến Đấu</h2>
+      <p>Chơi liên tục các màn Chiến đấu mà bạn không phải ngồi canh.</p>
+      <ul>
+        <li><b>Đọc màn đang chơi</b> và tra đội hình cho màn đó.</li>
+        <li><b>Xếp nhanh cả đội hình</b> khi giả lập hỗ trợ, nếu không thì kéo thả từng quân.</li>
+        <li><b>Không vào trận</b> khi chưa đọc được màn hoặc xếp chưa đủ quân.</li>
+        <li><b>Bình chọn cho đội hình</b> vừa thắng, chỉ một lượt.</li>
+      </ul>
+      <p class="muted">Cần khóa API đội hình. Gói Free dùng được chế độ này.</p>
+    </div>
+    <figure><img src="img/che-do-auto-battle.webp" width="1540" height="1112" alt="Màn Tự Động Chiến Đấu trong Tatabot: 23 trận thắng, đội hình màn 15-50 và diễn biến trận" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="vo-duong">
+    <div>
+      <h2><span class="pic full big" style="background:#e8563c"><img src="assets/modes/dojo.png" alt=""></span>Võ Đường Huy Hiệu</h2>
+      <p>Đi lần lượt các hệ Võ Đường và nhận huy hiệu.</p>
+      <ul>
+        <li>Lấy đội hình <b>trực tiếp từ máy chủ</b>, nên cần khóa API và kết nối mạng.</li>
+        <li>Xếp nhanh khi giả lập hỗ trợ, nếu không thì kéo thả.</li>
+        <li>Gặp thẻ chưa nhận ra thì chờ một lúc rồi bỏ qua. Mặc định là 180 giây.</li>
+        <li><b>Không bình chọn</b> đội hình ở chế độ này.</li>
+      </ul>
+    </div>
+    <figure><img src="img/che-do-vo-duong.webp" width="1540" height="1112" alt="Màn Võ Đường Huy Hiệu trong Tatabot: 18 trận thắng, 3 huy hiệu và đội hình hệ Lôi" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="rally">
+    <div>
+      <h2><span class="pic full big" style="background:#3a9ff0"><img src="assets/modes/rally.png" alt=""></span>Tổng Tấn Công</h2>
+      <p>Tự tham gia các nhóm Tổng Tấn Công.</p>
+      <ul>
+        <li>Chờ tin Tổng Tấn Công trong chat Liên Minh và vào lần lượt từng tin.</li>
+        <li>Một ô có nhiều nhóm thì cuộn danh sách và tham gia hết.</li>
+        <li>Dừng khi gặp màn hình lạ quá lâu để không bấm bừa.</li>
+      </ul>
+    </div>
+    <figure><img src="img/che-do-rally.webp" width="1540" height="1112" alt="Màn Tổng Tấn Công trong Tatabot: 14 nhóm đã tham gia và diễn biến" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="co-vat">
+    <div>
+      <h2><span class="pic big" style="background:#8a5cf6"><img src="assets/modes/artifact.png" alt=""></span>Phiêu Lưu Cổ Vật</h2>
+      <p>Chạy Phiêu Lưu Cổ Vật liên tục hoặc theo số lần bạn đặt.</p>
+      <ul>
+        <li>Đặt <b>tỉ lệ thắng tối thiểu</b>: thấp hơn mức đó thì bot rút lui.</li>
+        <li>Đặt <b>hệ số nhân</b>. Nếu lớn hơn mức tối đa của tài khoản, bot dùng mức tối đa.</li>
+        <li>Bật <b>Giới hạn số lần tiến lên</b> để tự dừng sau một số lần.</li>
+      </ul>
+    </div>
+    <figure><img src="img/che-do-co-vat.webp" width="1540" height="1112" alt="Màn Phiêu Lưu Cổ Vật trong Tatabot: kết quả hôm nay, hệ số nhân và tỉ lệ thắng tối thiểu" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="cau-ca">
+    <div>
+      <h2><span class="pic big" style="background:#27b8a6"><img src="assets/modes/fish.png" alt=""></span>Cuộc Thi Câu Cá</h2>
+      <p>Tự thả cần và giật khi cá cắn câu.</p>
+      <ul>
+        <li>Chỉnh <b>thời gian chạm sớm</b> cho khớp với máy của bạn. Mặc định là 0,2 giây.</li>
+      </ul>
+    </div>
+    <figure><img src="img/che-do-cau-ca.webp" width="1540" height="1112" alt="Màn Cuộc Thi Câu Cá trong Tatabot: 37 cá câu được trên 41 lần thả cần" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="dua-be">
+    <div>
+      <h2><span class="pic big" style="background:#ef4f7b"><img src="assets/modes/raft.png" alt=""></span>Đua Bè</h2>
+      <p>Quay bè cho đến khi hết bè hoặc đủ số lần bạn đặt.</p>
+      <ul>
+        <li>Đặt <b>hệ số nhân của bè</b> và <b>số lần quay tối đa</b>. Đặt 0 để quay đến khi hết bè.</li>
+        <li>Xếp <b>thứ tự ưu tiên</b> cho Phần Thưởng Bất Ngờ: Wishbox, Pinballs, trứng thú, thẻ bè và các quà khác.</li>
+        <li>Xong thì đóng sự kiện và về lại màn pinball.</li>
+      </ul>
+    </div>
+    <figure><img src="img/che-do-dua-be.webp" width="1540" height="1112" alt="Màn Đua Bè trong Tatabot: kết quả hôm nay, hệ số nhân và số lần quay tối đa" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="kho-bau">
+    <div>
+      <h2><span class="pic big" style="background:#4f6bdb"><img src="assets/modes/dig.png" alt=""></span>Truy Tìm Kho Báu</h2>
+      <p>Bàn đào hiện ngay trong Tatabot, giống bàn trong game.</p>
+      <ul>
+        <li>Tô nổi <b>ô nên đào trước</b> kèm tỉ lệ có kho báu.</li>
+        <li>Bấm một ô trong Tatabot, bot <b>đào đúng ô đó</b> trong game.</li>
+        <li><b>Không mua cuốc</b>: hết cuốc thì đóng cửa sổ mua và dừng.</li>
+      </ul>
+      <p class="muted">Các bước nằm ở <a href="huong-dan.html#kho-bau">Hướng dẫn</a>.</p>
+      <p class="need">Chế độ này cần giả lập được thiết lập thêm. Hỏi ở <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a> trước khi dùng.</p>
+    </div>
+    <figure><img src="img/che-do-kho-bau.webp" width="1540" height="1112" alt="Màn Truy Tìm Kho Báu trong Tatabot: bàn đào 7×7 với hai ô gợi ý 68% và 41%" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="zobo">
+    <div>
+      <h2><span class="pic big" style="background:#58a83a"><img src="assets/modes/zobo.png" alt=""></span>Săn Bắn Zobo</h2>
+      <p>Chỉ bắn trong phòng có boss lớn nhất, đỡ phí đạn.</p>
+      <ul>
+        <li>Chọn <b>đấu trường</b> từ Trozobo (1×) tới 1000×. Mặc định là map cao nhất đang mở, tối đa Vienzobo (200×).</li>
+        <li>Có boss thì bật <b>Khóa Mục Tiêu</b> và bắn. Không có boss thì sang phòng khác ngay.</li>
+        <li>Đổi phòng khi một boss nhận đủ số phát bạn đặt, hoặc bật <b>Bắn đến chết</b> để bắn đến khi boss chết hay rời đi.</li>
+        <li>Tự farm buff Khóa Mục Tiêu khi hết, và dùng thêm Cuồng Nộ nếu bạn bật.</li>
+        <li>Ghi lại số boss đã hạ, xu đã tiêu và điểm kiếm được.</li>
+      </ul>
+      <p class="need">Chế độ này cần giả lập được thiết lập thêm. Hỏi ở <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a> trước khi dùng.</p>
+    </div>
+    <figure><img src="img/che-do-zobo.webp" width="1540" height="1112" alt="Màn Săn Bắn Zobo trong Tatabot: 34 phòng đã vào, 9 boss đã hạ, xu và điểm" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="doi-hinh">
+    <div>
+      <h2>Tra đội hình</h2>
+      <p>Xem đội hình gợi ý cho từng màn ngay trong Tatabot.</p>
+      <ul>
+        <li>Chọn <b>Chiến đấu</b> hoặc một hệ Võ Đường, nhập màn như <code>15-50</code> rồi bấm <b>Tra cứu</b>.</li>
+        <li>Xem vị trí, bậc và tên từng Tatari. Bấm mũi tên để đổi đội hình.</li>
+        <li><b>Đọc từ màn hình</b> lấy màn đang mở trong giả lập.</li>
+        <li><b>Xếp nhanh vào game</b> đưa đội hình đang xem vào trận.</li>
+      </ul>
+      <p class="muted">Cần khóa API đội hình.</p>
+    </div>
+    <figure><img src="img/doi-hinh.webp" width="2200" height="1400" alt="Trang Đội hình với đội hình màn 15-50 gồm 15 Tatari" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="thong-ke">
+    <div>
+      <h2>Thống kê</h2>
+      <p>Biết bot đã làm được gì khi bạn vắng mặt.</p>
+      <ul>
+        <li>Kết quả của từng chế độ trong hôm nay, 7 ngày hoặc 30 ngày.</li>
+        <li>Xem lại từng lần chạy: bắt đầu lúc nào, chạy bao lâu, vì sao dừng.</li>
+      </ul>
+    </div>
+    <figure><img src="img/thong-ke.webp" width="2200" height="1400" alt="Trang Thống kê với kết quả hôm nay của tám chế độ" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="tu-xa">
+    <div>
+      <h2>Điều khiển từ xa</h2>
+      <p>Mở Tatabot trên điện thoại hoặc máy khác qua Internet.</p>
+      <ul>
+        <li>Dùng <b>địa chỉ tạm</b> hoặc <b>tên miền riêng</b>, vào bằng mật khẩu bạn đặt.</li>
+        <li>Quét mã QR để mở trang trên điện thoại.</li>
+        <li><b>Stream</b> cho bạn xem và chạm vào màn hình giả lập ngay trong trình duyệt.</li>
+        <li>Tắt từ xa không dừng chế độ đang chạy.</li>
+      </ul>
+    </div>
+    <figure><img src="img/tu-xa.webp" width="2200" height="1400" alt="Mục Điều khiển từ xa đang bật, có địa chỉ và mã QR" loading="lazy"></figure>
+  </section>
+
+  <section class="feature" id="ho-so">
+    <div>
+      <h2>Hồ sơ và cài đặt</h2>
+      <p>Mỗi giả lập một hồ sơ, không lẫn vào nhau.</p>
+      <ul>
+        <li><b>Tối đa 4 hồ sơ</b>, mỗi hồ sơ có thiết bị, khóa API và thông số riêng.</li>
+        <li><b>Sửa thông số khi đang chạy</b> với hầu hết chế độ, bot dùng giá trị mới mà không cần dừng.</li>
+        <li><b>Tự kiểm tra bản mới</b> và hiện nội dung thay đổi trước khi cài.</li>
+      </ul>
+    </div>
+    <figure><img src="img/cai-dat-khoa-api.webp" width="2200" height="1400" alt="Trang Cài đặt ở mục Khóa API, khóa đã thiết lập" loading="lazy"></figure>
+  </section>
+</main>
+
+<footer><div>
+  <a href="https://github.com/tatabot-app/tatabot-public">Tatabot trên GitHub</a>
+  <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi, góp ý</a>
+  <span>Hình ảnh trong game thuộc về Farlight Games.</span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

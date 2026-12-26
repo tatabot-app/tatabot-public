@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng Tatabot</title>
+<meta name="description" content="Cài Tatabot, kết nối giả lập, nhập khóa API, chạy từng chế độ, tra đội hình, đào kho báu và điều khiển từ xa.">
+<meta name="theme-color" content="#3e3a63">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./">Giới thiệu</a>
+    <a href="chuc-nang.html">Chức năng</a>
+    <a href="huong-dan.html" aria-current="page">Hướng dẫn</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main class="narrow">
+  <div class="page-head">
+    <h1>Hướng dẫn sử dụng</h1>
+    <p class="lead">Từ lúc cài đặt tới lúc bấm Bắt đầu. Mỗi hồ sơ chỉ cần thiết lập một lần.</p>
+  </div>
+
+  <h2 id="chuan-bi">Chuẩn bị giả lập</h2>
+  <ol class="steps">
+    <li><p><b>Bật ADB trong giả lập.</b> Tatabot được thử với MuMu Player (Android 12). Đặt màn hình dọc <code>1080×1920</code>, 480 DPI.</p></li>
+    <li><p><b>Cài và đăng nhập game</b> Clash of Critters bản Việt Nam (<code>com.farlightgames.pgame.gp.vn</code>).</p></li>
+  </ol>
+
+  <h2 id="cai-dat">Cài Tatabot</h2>
+  <ol class="steps">
+    <li><p><a data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải Tatabot</a> và chạy file <code>Tatabot-…-x64-setup.exe</code>. Muốn kiểm tra file, so mã SHA-256 với <a href="SHA256SUMS.txt">SHA256SUMS.txt</a>.</p></li>
+    <li><p>Mở Tatabot. Windows có thể hỏi về <code>adb.exe</code> trong hộp thoại tường lửa. Đó là ADB đi kèm Tatabot, dùng để nói chuyện với giả lập trên máy bạn.</p></li>
+  </ol>
+  <figure><img src="img/app.webp" width="2200" height="1400" alt="Cửa sổ Tatabot đang chạy Tự Động Chiến Đấu" loading="lazy"><figcaption>Hồ sơ ở trên cùng, danh sách chế độ bên trái, chế độ đang xem bên phải. Ảnh dùng số liệu mẫu.</figcaption></figure>
+
+  <h2 id="adb">Chọn thiết bị ADB</h2>
+  <ol class="steps">
+    <li><p>Vào <b>Cài đặt</b>, mục <b>Thiết bị</b>.</p></li>
+    <li><p>Mở giả lập trước, rồi chọn nó trong danh sách. Chưa thấy thì bấm <b>Quét lại</b>, hoặc chọn <b>Nhập địa chỉ khác…</b> và gõ địa chỉ ADB, ví dụ <code>127.0.0.1:5555</code>.</p></li>
+    <li><p>Bấm <b>Lưu thiết bị</b>. Mọi chế độ của hồ sơ này dùng thiết bị đó.</p></li>
+  </ol>
+  <figure><img src="img/cai-dat-thiet-bi.webp" width="2200" height="1400" alt="Trang Cài đặt ở mục Thiết bị với danh sách thiết bị ADB" loading="lazy"></figure>
+
+  <h2 id="api">Nhập khóa API đội hình</h2>
+  <p>Khóa dùng để tra đội hình và cho Tatabot biết gói của bạn. Chưa có khóa thì hồ sơ được tính là gói Free, và Tự Động Chiến Đấu cũng cần khóa để tra đội hình.</p>
+  <ol class="steps">
+    <li><p>Lấy khóa ở trang cá nhân của bạn tại <b>coc.lta90.site</b>.</p></li>
+    <li><p>Vào <b>Cài đặt</b>, mục <b>Khóa API</b>, dán khóa rồi bấm <b>Lưu khóa</b>. Khi xong, mục này ghi <b>Đã thiết lập</b>.</p></li>
+  </ol>
+  <figure><img src="img/cai-dat-khoa-api.webp" width="2200" height="1400" alt="Trang Cài đặt ở mục Khóa API, trạng thái Đã thiết lập" loading="lazy"></figure>
+  <div class="warn"><p><b>Giữ file này riêng tư.</b> Khóa được lưu dạng văn bản trong <code>ClashOfCritters.toml</code> của hồ sơ, thuộc thư mục <code>%APPDATA%\com.anhlt3010.Tatabot</code>. Đừng gửi file cho người khác.</p></div>
+
+  <h2 id="chay">Chọn chế độ và chạy</h2>
+  <ol class="steps">
+    <li><p>Ở trang <b>Chế độ</b>, chọn một chế độ bên trái và xem lại <b>Thông số</b>.</p></li>
+    <li><p>Đưa game về sảnh chính hoặc màn của chế độ đó, rồi bấm <b>Bắt đầu</b>.</p></li>
+    <li><p>Theo dõi kết quả và <b>Diễn biến</b>. Cần chi tiết hơn thì bấm <b>Xem nhật ký</b> ở góc dưới.</p></li>
+    <li><p>Bấm <b>Dừng</b> khi muốn dừng. Đóng cửa sổ Tatabot cũng dừng mọi chế độ.</p></li>
+  </ol>
+  <p class="muted">Mỗi chế độ làm gì, xem ở trang <a href="chuc-nang.html">Chức năng</a>.</p>
+
+  <h2 id="doi-hinh">Tra đội hình</h2>
+  <ol class="steps">
+    <li><p>Mở trang <b>Đội hình</b>, chọn <b>Chiến đấu</b> hoặc một hệ Võ Đường.</p></li>
+    <li><p>Nhập màn, ví dụ <code>15-50</code> (Võ Đường: <code>4-2</code>), rồi bấm <b>Tra cứu</b>. Hoặc bấm <b>Đọc từ màn hình</b> để lấy màn đang mở trong game.</p></li>
+    <li><p>Bấm mũi tên để xem đội hình khác. <b>Làm mới</b> hỏi lại máy chủ.</p></li>
+    <li><p>Mở màn chuẩn bị chiến đấu trong game, rồi bấm <b>Xếp nhanh vào game</b>.</p></li>
+  </ol>
+  <figure><img src="img/doi-hinh.webp" width="2200" height="1400" alt="Trang Đội hình, màn 15-50 với bàn 5×5 và danh sách 15 Tatari" loading="lazy"></figure>
+
+  <h2 id="kho-bau">Đào kho báu</h2>
+  <p class="need">Chế độ này cần giả lập được thiết lập thêm. Hỏi ở <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a> trước khi dùng.</p>
+  <ol class="steps">
+    <li><p>Chọn <b>Truy Tìm Kho Báu</b> rồi bấm <b>Bắt đầu</b>. Tatabot đưa game tới màn Kho Báu.</p></li>
+    <li><p>Nếu game hỏi chọn đồng đội để đào cùng, hãy chọn trong game.</p></li>
+    <li><p>Khi màn đào đã mở trong game, bấm <b>Bắt đầu đào</b> trong Tatabot. Lần đầu có thể mất vài chục giây để bàn hiện ra.</p></li>
+    <li><p>Khi thấy <b>Sẵn sàng: bấm một ô để đào</b>, bấm ô bạn muốn. Ô màu xanh là ô nên đào trước.</p></li>
+  </ol>
+  <figure><img src="img/che-do-kho-bau.webp" width="1540" height="1112" alt="Bàn đào kho báu trong Tatabot với hai ô gợi ý" loading="lazy"><figcaption>Bàn đào trong Tatabot, tỉ lệ là số liệu mẫu.</figcaption></figure>
+  <figure class="phone"><img src="img/kho-bau-game.png" width="720" height="1280" alt="Màn đào kho báu trong game với 12 trên 35 cuốc" loading="lazy"><figcaption>Cùng bàn đó trong game. Ảnh người chơi đã được che.</figcaption></figure>
+
+  <h2 id="tu-xa">Điều khiển từ xa</h2>
+  <ol class="steps">
+    <li><p>Vào <b>Cài đặt</b>, mục <b>Điều khiển từ xa</b>. Chọn <b>Địa chỉ tạm</b> để dùng ngay, hoặc <b>Tên miền riêng</b> nếu bạn có tên miền trên Cloudflare.</p></li>
+    <li><p>Đặt mật khẩu web ít nhất 8 ký tự và bấm <b>Lưu cấu hình</b>.</p></li>
+    <li><p>Bấm <b>Bật</b>, quét mã QR bằng điện thoại rồi đăng nhập.</p></li>
+  </ol>
+  <div class="note"><p>Địa chỉ tạm đổi mỗi lần bật. Hãy bật trước khi ra ngoài và lưu lại địa chỉ.</p></div>
+
+  <h2 id="nhieu-ho-so">Chạy nhiều giả lập</h2>
+  <p>Bấm nút <b>+</b> cạnh các hồ sơ ở trên cùng để thêm hồ sơ, tối đa 4 với gói Plus và Pro. Mỗi hồ sơ cần một địa chỉ ADB riêng, đừng cho hai hồ sơ dùng chung một giả lập. Muốn xóa hồ sơ thì vào <b>Cài đặt</b>, mục <b>Hồ sơ</b>.</p>
+
+  <h2 id="cap-nhat">Cập nhật</h2>
+  <p>Tatabot kiểm tra bản mới khi mở và sau đó 15 phút một lần. Có bản mới thì chọn <b>Cập nhật ngay</b> hoặc <b>Bỏ qua</b>. Muốn tự kiểm tra, vào <b>Cài đặt</b>, mục <b>Cập nhật</b>.</p>
+
+  <h2 id="loi">Xử lý sự cố</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Hiện tượng</th><th>Cách xử lý</th></tr></thead>
+    <tbody>
+      <tr><th>Không kết nối được giả lập</th><td>Kiểm tra giả lập đang chạy và địa chỉ trong <b>Cài đặt</b>, mục <b>Thiết bị</b> đúng với giả lập.</td></tr>
+      <tr><th>Chế độ bị khóa, ghi “Cần gói Plus hoặc Pro”</th><td>Kiểm tra khóa API của hồ sơ đã ở trạng thái <b>Đã thiết lập</b>. Mỗi hồ sơ dùng gói của khóa đã lưu trong hồ sơ đó.</td></tr>
+      <tr><th>Tra đội hình không ra kết quả</th><td>Kiểm tra khóa API và kết nối mạng, rồi bấm <b>Làm mới</b>.</td></tr>
+      <tr><th>Đội hình được kéo thả thay vì xếp nhanh</th><td>Bình thường khi giả lập không hỗ trợ xếp nhanh hoặc game vừa lên bản mới. Bot vẫn đánh tiếp, chỉ chậm hơn.</td></tr>
+      <tr><th>Truy Tìm Kho Báu hoặc Săn Bắn Zobo không chạy được</th><td>Kiểm tra sự kiện đang mở và không có hộp thoại nào che game. Hai chế độ này còn cần giả lập được thiết lập thêm, hỏi ở <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a>.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Vẫn lỗi? Gửi ảnh nhật ký ở <a href="https://github.com/tatabot-app/tatabot-public/issues">GitHub Issues</a>, nhớ che thông tin cá nhân.</p>
+</main>
+
+<footer><div>
+  <a href="https://github.com/tatabot-app/tatabot-public">Tatabot trên GitHub</a>
+  <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi, góp ý</a>
+  <span>Hình ảnh trong game thuộc về Farlight Games.</span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

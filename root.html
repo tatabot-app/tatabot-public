@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn root giả lập cho Tatabot</title>
+<meta name="description" content="Bật root cho giả lập MuMu Player.">
+<meta name="theme-color" content="#3e3a63">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="./"><img src="assets/logo.png" alt="">Tatabot</a>
+  <nav class="nav" aria-label="Chính">
+    <a href="./">Giới thiệu</a>
+    <a href="chuc-nang.html">Chức năng</a>
+    <a href="huong-dan.html">Hướng dẫn</a>
+    <a class="dl" data-download href="https://github.com/tatabot-app/tatabot-public/releases/latest">Tải về</a>
+  </nav>
+</div></header>
+
+<main class="narrow">
+  <div class="page-head">
+    <h1>Hướng dẫn root giả lập</h1>
+    <p class="lead">Root chỉ cần làm một lần cho mỗi giả lập. Nó không cần thiết để dùng Tatabot, nhưng mở thêm ba thứ: Xếp nhanh, Săn Bắn Zobo và bàn đào Kho Báu.</p>
+  </div>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Có root thì được gì</th><th>Không root</th></tr></thead>
+    <tbody>
+      <tr><td><b>Xếp nhanh</b> trong Tự Động Chiến Đấu và Võ Đường: xếp cả đội hình trong vài giây.</td><td>Vẫn chạy, nhưng phải kéo thả từng con nên chậm hơn nhiều.</td></tr>
+      <tr><td><b>Săn Bắn Zobo</b>: dùng được chế độ này.</td><td>Không dùng được.</td></tr>
+      <tr><td><b>Truy Tìm Kho Báu</b>: bàn đào, gợi ý ô nên đào.</td><td>Tatabot không làm gì trong game, bạn tự đào.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="note"><p><b>Chỉ root giả lập, không root máy Windows hay điện thoại của bạn.</b> Tatabot chỉ cần lệnh <code>su</code> chạy được từ ADB shell của giả lập. Root giả lập có rủi ro riêng với dữ liệu trong giả lập đó; bạn tự cân nhắc và tự chịu trách nhiệm.</p></div>
+
+  <h2>Chọn cách theo phiên bản Android của giả lập</h2>
+  <div class="pairs" style="margin-bottom:22px">
+    <div><h3><a href="#mumu-12">MuMu Player, Android 12</a></h3><p>Chỉ bật root trong cài đặt của MuMu. <b>Không cần KernelSU.</b></p></div>
+    <div><h3><a href="#kernelsu">MuMu Player, Android 15</a></h3><p>Bật root trong MuMu, rồi cấp quyền cho Shell trong ứng dụng <b>KernelSU</b>.</p></div>
+  </div>
+  <p class="muted">Không chắc giả lập của bạn là Android mấy? Mở trình quản lý MuMu Player: mỗi giả lập có dòng nhãn <i>Android 12</i> hoặc <i>Android 15</i> ngay dưới tên.</p>
+
+  <h2 id="mumu-12">Cách 1: MuMu Android 12, không cần KernelSU</h2>
+  <ol class="steps">
+    <li><p><strong>Mở cài đặt thiết bị của MuMu.</strong> Trong cửa sổ giả lập, bấm nút <b>⋯</b> trên thanh công cụ rồi chọn <b>Device Settings</b> (Cài đặt thiết bị).</p></li>
+    <li><p><strong>Bật quyền root.</strong> Tìm mục root trong cài đặt và bật lên.</p></li>
+    <li><p><strong>Khởi động lại giả lập</strong> (menu <b>⋯ → Restart Device</b>) để quyền root có hiệu lực.</p></li>
+    <li><p><strong>Kiểm tra</strong> theo <a href="#kiem-tra">phần kiểm tra root</a> bên dưới.</p></li>
+  </ol>
+  <p class="muted">Bản này của MuMu không có ứng dụng KernelSU: chỉ cần bật root trong cài đặt của MuMu.</p>
+
+  <h2 id="kernelsu">Cách 2: MuMu Android 15, dùng KernelSU</h2>
+  <p>Làm một lần cho mỗi giả lập.</p>
+  <ol class="steps">
+    <li><p><strong>Bật quyền root của giả lập</strong> trong cài đặt của MuMu Player, rồi khởi động lại giả lập. Giả lập đã bật root sẽ có sẵn ứng dụng <b>KernelSU</b>.</p></li>
+    <li><p><strong>Mở KernelSU.</strong> Trang chủ phải báo <b>Working</b>. Số <b>Superuser</b> bằng 0 nghĩa là chưa ứng dụng nào được cấp quyền.</p>
+      <figure class="phone"><img src="img/root-kernelsu-1.png" width="420" height="746" alt="Trang chủ KernelSU báo Working, Superuser bằng 0" loading="lazy"><figcaption>Trang chủ KernelSU: Working, Superuser = 0.</figcaption></figure></li>
+    <li><p><strong>Chuyển sang tab Superuser</strong> và chọn mục <b>Shell</b> (<code>com.android.shell</code>). Nếu không thấy, bật hiển thị ứng dụng hệ thống trong menu <b>⋯</b>.</p>
+      <figure class="phone"><img src="img/root-kernelsu-2.png" width="420" height="746" alt="Tab Superuser của KernelSU, danh sách có mục Shell" loading="lazy"><figcaption>Tab Superuser, chọn Shell.</figcaption></figure></li>
+    <li><p><strong>Bật công tắc Superuser</strong> của Shell. Chỉ cần cấp cho Shell, không cần cấp cho game hay trình duyệt.</p>
+      <div class="phones">
+        <figure class="phone"><img src="img/root-kernelsu-3.png" width="420" height="746" alt="Công tắc Superuser của Shell đang tắt" loading="lazy"><figcaption>Trước: công tắc tắt.</figcaption></figure>
+        <figure class="phone"><img src="img/root-kernelsu-4.png" width="420" height="746" alt="Công tắc Superuser của Shell đã bật" loading="lazy"><figcaption>Sau: công tắc bật.</figcaption></figure>
+      </div></li>
+  </ol>
+
+  <h2 id="kiem-tra">Kiểm tra root</h2>
+  <p>Mở PowerShell trên Windows và chạy lệnh dưới đây (dùng ADB đi kèm Tatabot, thay địa chỉ bằng địa chỉ ADB của giả lập mà bạn đã nhập trong Tatabot):</p>
+<pre><code>&amp; "$env:LOCALAPPDATA\Tatabot\binaries\adb.exe" -s 127.0.0.1:5555 shell "su -c id"</code></pre>
+  <p>Kết quả đúng có chứa <code>uid=0(root)</code>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Kết quả</th><th>Nghĩa là</th></tr></thead>
+    <tbody>
+      <tr><td><code>uid=0(root)</code></td><td>Xong. Tatabot dùng được Xếp nhanh, Zobo và bàn đào Kho Báu.</td></tr>
+      <tr><td><code>su: inaccessible or not found</code></td><td>Chưa có quyền root. Với Android 12: kiểm tra lại công tắc root và khởi động lại giả lập. Với KernelSU: công tắc Superuser của Shell chưa bật (hoặc bị mất sau khi cập nhật KernelSU), làm lại bước 3 và 4 của Cách 2.</td></tr>
+      <tr><td><code>device not found</code></td><td>Địa chỉ ADB sai hoặc giả lập chưa chạy. Dùng đúng địa chỉ ở <b>Cài đặt</b>, mục <b>Thiết bị</b>.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Sau khi root xong</h2>
+  <ul>
+    <li>Không cần cài hay đổi gì trong Tatabot: lần chạy sau, Tatabot tự nhận ra giả lập đã root.</li>
+    <li><b>Xếp nhanh</b> chỉ chạy với phiên bản game đã được kiểm chứng (gần đây nhất: 0.54.1). Game cập nhật lên bản mới hơn thì Tatabot tự quay về kéo thả cho tới khi có bản Tatabot hỗ trợ.</li>
+  </ul>
+  <p>Tiếp theo: <a href="huong-dan.html#kho-bau">đào kho báu với bàn trong Tatabot</a> hoặc <a href="chuc-nang.html#zobo">Săn Bắn Zobo</a>.</p>
+</main>
+
+<footer><div>
+  <a href="https://github.com/tatabot-app/tatabot-public">Tatabot trên GitHub</a>
+  <a href="https://github.com/tatabot-app/tatabot-public/issues">Báo lỗi, góp ý</a>
+  <span>Hình ảnh trong game thuộc về Farlight Games.</span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

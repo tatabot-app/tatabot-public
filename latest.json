@@ -1,0 +1,11 @@
+{
+  "pub_date": "2027-01-01T05:03:44Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://tatabot-app.github.io/tatabot-public/Tatabot-2.16.0-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSd0hvVWNIcXlDVVA5czloR2pQQXYvaHUrTzFET2x1LzJsL2NZcnhUcVJjcHp4V3VMOFF4S01DakQxeldhcG56Wm81MTZXbkR1S3UwaEVMd3o2RS9la3lIdEFLeVNNTFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc5ODA1CWZpbGU6VGF0YWJvdC0yLjE2LjAteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMApNYlZKbXBBdGxUSUhTWTFmcHQvcnpWUU14YWhNUjRNdk13WUFkWHpPVCtvb2JBWEZzNzZraklWOHNVZDkyeUN0RlVsNUdmQWJaZTBpbXNLdVJaTG9Ddz09Cg=="
+    }
+  },
+  "version": "2.16.0",
+  "notes": "### Tính năng mới\n\n- Chiến Dịch Dấu Chân: chế độ mới, thay cho Truy Tìm Kho Báu (sự kiện này đã hết trong game nên tạm ẩn; lịch sử chạy cũ vẫn còn). Cách dùng như cũ: bot mở sự kiện, bạn chọn đồng đội trong game, rồi bấm ô muốn đào ngay trên Tatabot.\n- Bàn đào vẽ riêng các ô đá không đào được, và không tính chúng khi gợi ý.\n- Ô mà Máy Dò trong game đã đánh dấu chắc chắn có kho báu nên được gợi ý 100%, và các ô khác được tính lại theo đó.\n- Thông số mới \"Số lần dùng Máy Dò mỗi map\": bot tự bấm Máy Dò tới số lần này khi game còn lượt và chưa có ô nào chắc chắn có kho báu. 0 (mặc định) là không dùng.\n- Bot xem số cuốc trước mỗi lần đào, không đủ thì dừng mà không chạm vào game.\n\n### Sửa lỗi\n\n- Bàn đào chưa ai tìm ra kho báu nào không còn bị báo là bản game chưa được hỗ trợ."
+}
